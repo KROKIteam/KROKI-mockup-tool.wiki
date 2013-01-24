@@ -5,4 +5,6 @@ Project first started as three separate master degree assignments by students Vl
 Tool consists of three main parts:  
 1. Graphical mockup editor, in which users can easily create application mockups by dragging and dropping visual elements on forms or via textual console.  
 2. Generic business standalone (desktop) Java application that configures itself based on input data provided by mockups.  
-3. Web version (based on Restlet technology) of generic business Java application.
+3. Web version (based on Restlet technology) of generic business Java application.  
+
+This software is distributed under the terms of MIT license (see LICENSE.txt).

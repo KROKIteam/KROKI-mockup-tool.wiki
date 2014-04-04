@@ -8,3 +8,7 @@ Tool consists of three main parts:
 **3.** Web version (based on Restlet technology) of generic business Java application.  
 
 This software is distributed under the terms of MIT license (see LICENSE.txt).
+
+# Wiki Contents:
+1. Contributors
+2. [Publications](https://github.com/KROKIteam/KROKI-mockup-tool/wiki/Publications)

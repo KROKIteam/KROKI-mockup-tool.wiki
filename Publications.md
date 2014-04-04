@@ -11,8 +11,8 @@
 ### 2012:
 * Milorad Filipović, Gordana Milosavljević, Igor Dejanović, _Adaptive Architecture of Web Application Based on Aspects_, YuInfo, Kopaonik, 2012 (in Serbian) [link](https://www.researchgate.net/publication/261328610_Adaptive_Architecture_of_Web_Application_Based_on_Aspects?ev=prf_pub)
 
-
-Branko Perisic, Gordana Milosavljevic, Igor Dejanovic, Branko Milosavljevic, _UML profile for specifying user interfaces of business applications_, Computer Science and Information Systems, Vol. 01/2011; pp. 405-426, 2011, [link](http://www.doiserbia.nb.rs/img/doi/1820-0214/2011/1820-02141100010P.pdf)
+### 2011:
+* Branko Perisic, Gordana Milosavljevic, Igor Dejanovic, Branko Milosavljevic, _UML profile for specifying user interfaces of business applications_, Computer Science and Information Systems, Vol. 01/2011; pp. 405-426, 2011, [link](http://www.doiserbia.nb.rs/img/doi/1820-0214/2011/1820-02141100010P.pdf)
 
 # Master Thesis
 

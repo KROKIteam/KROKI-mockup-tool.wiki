@@ -14,12 +14,15 @@ _Aspects_, YuInfo, Kopaonik, 2012 (in Serbian) [link](https://www.researchgate.n
 
 # Master Thesis
 
+### 2013:
 Renata Vaderna, _Integration of a Class Editor with Kroki Tool For Sketching Business Applications_, University of Novi Sad, 2013.
 
 Željko Ivković, _Implementation of a Basis for Cooperation Between Kroki Tool for Sketching Business Applications and General Purpose UML Modeling Tools_, University of Novi Sad, 2013.
 
+### 2012:
 Vladan Marsenić, _Interactive Development Enviroment for Specification of Business Applications_, University of Novi Sad, 2012.
 
+### 2011:
 Milorad Filipović, _Adaptive Architecture of Web Application Based on Aspects_, University of Novi Sad, 2011.
 
 Darko Pejaković, _Adaptive Architecture of Desktop Application Based on Aspects_, University of Novi Sad, 2011.

@@ -7,8 +7,8 @@ Tool consists of three main parts:
 **2.** Generic business standalone (desktop) Java application that configures itself based on input data provided by mockups.  
 **3.** Web version (based on Restlet technology) of generic business Java application.  
 
-This software is distributed under the terms of MIT license (see LICENSE.txt).
-
 # Wiki Contents:
 1. [Contributros](https://github.com/KROKIteam/KROKI-mockup-tool/wiki/Contributors)
 2. [Publications](https://github.com/KROKIteam/KROKI-mockup-tool/wiki/Publications)
+
+_This software is distributed under the terms of MIT license (see LICENSE.txt)._

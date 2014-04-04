@@ -10,5 +10,5 @@ Tool consists of three main parts:
 This software is distributed under the terms of MIT license (see LICENSE.txt).
 
 # Wiki Contents:
-1. Contributors
+1. [Contributros](https://github.com/KROKIteam/KROKI-mockup-tool/wiki/Contributors)
 2. [Publications](https://github.com/KROKIteam/KROKI-mockup-tool/wiki/Publications)

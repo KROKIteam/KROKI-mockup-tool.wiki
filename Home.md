@@ -1,4 +1,4 @@
-![KROKI](https://dl.dropboxusercontent.com/u/24945700/slike/KROKI%20banner.jpg)
+![KROKI](https://dl.dropboxusercontent.com/u/24945700/models%202014/plakat/slike/kroki-splashscreen.png)
 
 KROKI is an open-source mockup driven development environment for rapid prototyping and development of business Java applications.  
 Project first started as three separate master degree assignments by students Vladan Marsenić, Darko Pejaković, Milorad Filipović and their mentor Gordana Milosavljević, PhD, on Faculty of technical sciences in Novi sad, Serbia. The projects are now integrated into a single tool that allows user-assisted creation of mockups for standard business Java application and live demonstration of developed system in web and desktop (Java Swing) version.  

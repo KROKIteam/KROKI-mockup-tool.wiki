@@ -1,7 +1,8 @@
 ### 2015:
 
-* Sebastijan Kaplar, Milorad Filipović, Gordana Milosavljević, Goran Sladić, Kroki Administration Subsystem Based on RBAC Standard and Aspects, ICIST, Kopaonik, 2015
-* Milorad Filipović, Sebastijan Kaplar, Renata Vaderna, Željko Ivković, Gordana Milosavljević, Igor Dejanović, Aspect-Oriented Engines for Kroki Models Execution, ICIST, Kopaonik, 2015
+* Sebastijan Kaplar, Milorad Filipović, Gordana Milosavljević, Goran Sladić, _Kroki Administration Subsystem Based on RBAC Standard and Aspects_, ICIST, Kopaonik, 2015.
+* Milorad Filipović, Sebastijan Kaplar, Renata Vaderna, Željko Ivković, Gordana Milosavljević, Igor Dejanović, ??_Aspect-Oriented Engines for Kroki Models Execution_, ICIST, Kopaonik, 2015.
+* Renata Vaderma, Gordana Milosavljević, Igor Dejanović, _Graph Layout Algorithms and Libraries: Overview and Improvements_, ICIST, Kopaonik, 2015.
 
 ### 2014:
 * Renata Vaderna, Gordana Milosavljević, Igor Dejanović, Milorad Filipović, Željko Ivković, _Enhancing Kroki Tool by Providing a Graphical UML Editor_, YuInfo, Kopaonik, 2014. (in Serbian) [link](https://www.researchgate.net/publication/261225260_Enhancing_Kroki_Tool_by_Providing_a_Graphical_UML_Editor?ev=prf_pub)
@@ -33,7 +34,6 @@
 * Milorad Filipović, _Adaptive Architecture of Web Application Based on Aspects_, University of Novi Sad, 2011.
 
 * Darko Pejaković, _Adaptive Architecture of Desktop Application Based on Aspects_, University of Novi Sad, 2011.
-
 
 
 
